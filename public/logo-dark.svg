@@ -1,0 +1,30 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="200" height="200" rx="40" fill="#0F172A"/>
+  
+  <!-- 主圆形 -->
+  <circle cx="100" cy="100" r="70" fill="#2563EB"/>
+  
+  <!-- DevX 文字 -->
+  <path d="M55 85C55 77.268 61.268 71 69 71H83C90.732 71 97 77.268 97 85V115C97 122.732 90.732 129 83 129H69C61.268 129 55 122.732 55 115V85Z" fill="white"/>
+  <path d="M69 81H83C85.209 81 87 82.791 87 85V115C87 117.209 85.209 119 83 119H69C66.791 119 65 117.209 65 115V85C65 82.791 66.791 81 69 81Z" fill="#2563EB"/>
+  
+  <!-- X 符号 -->
+  <path d="M120 71L145 129" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <path d="M145 71L120 129" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- 代码符号装饰 -->
+  <path d="M40 140L25 100L40 60" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 140L175 100L160 60" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- 光效 -->
+  <circle cx="100" cy="100" r="85" stroke="url(#paint0_linear)" stroke-width="2"/>
+  
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="paint0_linear" x1="30" y1="30" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

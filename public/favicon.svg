@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="32" height="32" rx="6" fill="#3B82F6"/>
+  
+  <!-- DevX 简化版 -->
+  <path d="M9 13.5C9 12.12 10.12 11 11.5 11H13.5C14.88 11 16 12.12 16 13.5V18.5C16 19.88 14.88 21 13.5 21H11.5C10.12 21 9 19.88 9 18.5V13.5Z" fill="white"/>
+  <path d="M11.5 13H13.5C13.78 13 14 13.22 14 13.5V18.5C14 18.78 13.78 19 13.5 19H11.5C11.22 19 11 18.78 11 18.5V13.5C11 13.22 11.22 13 11.5 13Z" fill="#3B82F6"/>
+  
+  <!-- X 简化版 -->
+  <path d="M19 11L23 21" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M23 11L19 21" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg>
